@@ -16,6 +16,15 @@ type Single = {
 
 const singles: Single[] = [
   {
+    title: "Night Shift",
+    slug: "night-shift",
+    staticImage: "/images/singles/night-shift.jpg",
+    hoverGif: null,
+    hasVideo: true,
+    songUrl: "https://ffm.to/night_shift",
+    videoUrl: "https://www.youtube.com/watch?v=Gmk4S0sTHF8",
+  },
+  {
     title: "Arteries",
     slug: "arteries",
     staticImage: "/images/singles/arteries.jpg",

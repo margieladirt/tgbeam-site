@@ -12,6 +12,10 @@ type Video = {
 
 const videos: Video[] = [
   {
+    title: "Night Shift",
+    youtubeId: "Gmk4S0sTHF8",
+  },
+  {
     title: "Arteries",
     youtubeId: "dlP14j0abUg",
   },
