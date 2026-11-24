@@ -16,6 +16,14 @@ type Single = {
 
 const singles: Single[] = [
   {
+    title: "Harajuku Darling",
+    slug: "harajuku-darling",
+    staticImage: "/images/singles/harajuku-darling.jpg",
+    hoverGif: null,
+    hasVideo: false,
+    songUrl: "https://ffm.to/harajuku-darling",
+  },
+  {
     title: "Night Shift",
     slug: "night-shift",
     staticImage: "/images/singles/night-shift.jpg",

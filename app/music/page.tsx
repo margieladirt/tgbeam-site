@@ -12,6 +12,12 @@ type Release = {
 
 const releases: Release[] = [
   {
+    title: "Harajuku Darling",
+    cover: "/images/singles/harajuku-darling.jpg",
+    smartlink: "https://ffm.to/harajuku-darling",
+    tag: "Single",
+  },
+  {
     title: "Night Shift",
     cover: "/images/singles/night-shift.jpg",
     smartlink: "https://ffm.to/night_shift",
